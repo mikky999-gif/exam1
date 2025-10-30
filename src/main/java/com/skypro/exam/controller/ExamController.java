@@ -2,11 +2,10 @@ package com.skypro.exam.controller;
 
 import com.skypro.exam.model.Question;
 import com.skypro.exam.service.ExaminerService;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
 
@@ -22,7 +21,12 @@ public class ExamController {
 
     @GetMapping("/get/{amount}")
     public ResponseEntity<List<Question>> getQuestions(@PathVariable int amount) {
-        List<Question> questions = examinerService.getQuestions(amount);
-        return ResponseEntity.ok(questions);
+        List<Question> allQuestions = examinerService.getQuestions(amount);
+
+        if (amount > allQuestions.size()) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Количество запрашиваемых вопросов превышает доступные.");
+        }
+
+        return ResponseEntity.ok(allQuestions);
     }
 }

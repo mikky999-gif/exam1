@@ -1,12 +1,15 @@
-package com.skypro.exam.service;
+package com.skypro.exam.test;
 
 import com.skypro.exam.model.Question;
+import com.skypro.exam.service.JavaQuestionService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
 
 import static org.assertj.core.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class JavaQuestionServiceTest {
 

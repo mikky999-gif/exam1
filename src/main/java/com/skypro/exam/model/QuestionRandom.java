@@ -1,4 +1,3 @@
-
 package com.skypro.exam.model;
 
 import java.util.List;

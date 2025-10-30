@@ -1,6 +1,9 @@
-package com.skypro.exam.service;
+package com.skypro.exam.test;
 
 import com.skypro.exam.model.Question;
+import com.skypro.exam.service.ExaminerServiceImpl;
+import com.skypro.exam.service.JavaQuestionService;
+import com.skypro.exam.service.QuestionService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.web.server.ResponseStatusException;
