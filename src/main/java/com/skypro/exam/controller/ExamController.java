@@ -21,12 +21,7 @@ public class ExamController {
 
     @GetMapping("/get/{amount}")
     public ResponseEntity<List<Question>> getQuestions(@PathVariable int amount) {
-        List<Question> allQuestions = examinerService.getQuestions(amount);
-
-        if (amount > allQuestions.size()) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Количество запрашиваемых вопросов превышает доступные.");
-        }
-
-        return ResponseEntity.ok(allQuestions);
+        List<Question> questions = examinerService.getQuestions(amount);
+        return ResponseEntity.ok(questions);
     }
 }

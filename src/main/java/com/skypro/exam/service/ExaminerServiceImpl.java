@@ -8,13 +8,10 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 @Service
-public class ExaminerServiceImpl implements ExaminerService {
-
-    private final QuestionService questionService;
+public class ExaminerServiceImpl extends AbstractExaminerService {
 
     public ExaminerServiceImpl(QuestionService questionService) {
-
-        this.questionService = questionService;
+        super(questionService);
     }
 
     @Override
