@@ -16,3 +16,4 @@ public class GlobalExceptionHandler {
         return new ResponseEntity<>(ex.getReason(), status);
     }
 }
+

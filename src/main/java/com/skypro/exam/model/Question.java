@@ -45,3 +45,4 @@ public class Question {
         return "Вопрос: " + question + ". Ответ: " + answer;
     }
 }
+

@@ -30,3 +30,4 @@ public abstract class AbstractExaminerService implements ExaminerService {
                 .collect(Collectors.toList());
     }
 }
+

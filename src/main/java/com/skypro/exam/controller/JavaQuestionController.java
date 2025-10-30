@@ -33,3 +33,4 @@ public class JavaQuestionController {
         return ResponseEntity.ok(questions);
     }
 }
+

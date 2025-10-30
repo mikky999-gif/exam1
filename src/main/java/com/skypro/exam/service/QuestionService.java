@@ -8,3 +8,4 @@ public interface QuestionService {
     Question addQuestion(Question question);
     boolean removeQuestion(Question question);
 }
+
